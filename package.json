@@ -1,0 +1,43 @@
+{
+  "name": "vitepress-plugin-hitsteps",
+  "version": "0.1.0",
+  "description": "Hitsteps web analytics plugin for VitePress. Adds the Hitsteps tracking loader (SPA-aware) to every page with one option.",
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json"
+  },
+  "keywords": [
+    "vitepress",
+    "vitepress-plugin",
+    "vite-plugin",
+    "analytics",
+    "hitsteps",
+    "tracking",
+    "web-analytics"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Hitsteps/vitepress-plugin-hitsteps.git"
+  },
+  "homepage": "https://github.com/Hitsteps/vitepress-plugin-hitsteps#readme",
+  "bugs": {
+    "url": "https://github.com/Hitsteps/vitepress-plugin-hitsteps/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0"
+  },
+  "files": [
+    "index.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test"
+  }
+}
