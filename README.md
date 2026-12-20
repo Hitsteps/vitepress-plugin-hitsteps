@@ -5,7 +5,7 @@ tracker to every page of your site with your Hitsteps site code — one option,
 no build-time network calls.
 
 New to Hitsteps? [Start your 7-day Pro trial](https://www.hitsteps.com/register.php?utm_source=vitepress&utm_medium=plugin&utm_campaign=vitepress_integration),
-add your website and copy its tracking code from **Settings → Tracking code**.
+add your website and copy its tracking code from the [Setup tracking-code step](https://www.hitsteps.com/plugin/?type=vitepress) before dashboard access.
 
 ## Install
 
@@ -30,8 +30,31 @@ export default defineConfig({
 });
 ```
 
-Find your site code in Hitsteps under **Settings → Tracking code** (it is the
-`code=` value of the tracking snippet there).
+Find your site code in the Setup tracking-code step, or under **Settings → Tracking code**
+if you already have dashboard access (it is the `code=` value of the tracking snippet there).
+
+## Build and check your first visit
+
+The plugin is build-only, so after you save the config above, rebuild your site
+with `vitepress build` (or your normal build/deploy command) and deploy the new
+build. The tracker is injected into the built pages, not the dev server.
+
+Open your published site in a private window or on a phone, where your own
+visits are not excluded. Loading the tracker code alone does not confirm a
+visit; wait for a real page to be recorded.
+
+- **Still waiting to start your trial?** Within seven days of signing up, open
+  Setup tracking-code step in Hitsteps and look for **First visit recorded**.
+
+**Already have dashboard access?** Check three navigations in your live
+report and look for one additional pageview after each step.
+
+1. Open a docs page (expected: one pageview).
+2. Open a second docs page through an internal link (expected: one pageview).
+3. Press Back (expected: one pageview for the first page again).
+
+In an isolated built fixture using plugin 0.1.0, VitePress 1.6.4 and Node.js 24,
+all three steps recorded exactly one pageview each. The disabled control recorded zero.
 
 ## Options
 
