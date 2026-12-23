@@ -100,7 +100,8 @@ test('injectHitstepsLoader puts exactly one script tag inside <head>', () => {
   const headEnd = out.indexOf('</head>');
   const loaderAt = out.indexOf('hitsteps.dev/code?code=' + CODE);
   assert.ok(loaderAt >= 0 && loaderAt < headEnd, 'loader must be inside <head>');
-  assert.ok(out.includes('<script>(function(){var hstc='));
+  // The tag carries the Cloudflare Rocket Loader opt-out.
+  assert.ok(out.includes('<script data-cfasync="false">(function(){var hstc='));
   // The rest of the page is preserved.
   assert.ok(out.includes('<div id="app"></div>'));
   assert.ok(out.includes('<title>t</title>'));
@@ -118,7 +119,7 @@ test('injectHitstepsLoader is deterministic and does not duplicate on re-run of 
 test('injectHitstepsLoader handles a page without </head> defensively', () => {
   const noHead = '<div id="app">x</div>';
   const out = injectHitstepsLoader(noHead, CODE);
-  assert.ok(out.startsWith('<script>'));
+  assert.ok(out.startsWith('<script data-cfasync="false">'));
   assert.equal(out.split('hitsteps.dev/code?code=' + CODE).length - 1, 1);
 });
 

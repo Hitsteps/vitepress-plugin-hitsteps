@@ -99,7 +99,9 @@ export function buildLoaderScript(siteCode) {
  */
 export function injectHitstepsLoader(html, siteCode) {
   const { siteCode: code } = normalizeOptions({ siteCode });
-  const tag = '<script>' + buildLoaderScript(code) + '</script>';
+  // data-cfasync="false" opts the tag out of Cloudflare Rocket Loader, which
+  // would otherwise defer the loader and lose visitors who leave early.
+  const tag = '<script data-cfasync="false">' + buildLoaderScript(code) + '</script>';
   const closeIndex = html.lastIndexOf('</head>');
   if (closeIndex >= 0) {
     return html.slice(0, closeIndex) + tag + html.slice(closeIndex);
