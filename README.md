@@ -1,11 +1,20 @@
 # vitepress-plugin-hitsteps
 
+See who is on your site right now, where they came from and which pages they open. Click heatmaps show you what gets their attention.
+
 Hitsteps web analytics for [VitePress](https://vitepress.dev). Adds the Hitsteps
 tracker to every page of your site with your Hitsteps site code — one option,
 no build-time network calls.
 
-New to Hitsteps? [Start your 7-day Pro trial](https://www.hitsteps.com/register.php?utm_source=vitepress&utm_medium=plugin&utm_campaign=vitepress_integration),
+![Hitsteps live visitors and visitor journey, example data](https://raw.githubusercontent.com/Hitsteps/vitepress-plugin-hitsteps/main/docs/images/live-visitors.png)
+
+![Hitsteps click heatmap on a page, example data](https://raw.githubusercontent.com/Hitsteps/vitepress-plugin-hitsteps/main/docs/images/click-heatmap.png)
+
+See each step for VitePress, including how to check your first visit, in the [VitePress install guide](https://www.hitsteps.com/plugin/?type=vitepress).
+
+New to Hitsteps? [Create your account](https://www.hitsteps.com/register.php?utm_source=vitepress&utm_medium=plugin&utm_campaign=vitepress_integration),
 add your website and copy its tracking code from the [Setup tracking-code step](https://www.hitsteps.com/plugin/?type=vitepress) before dashboard access.
+Choose a plan and confirm a card to start your 7-day trial. Billing starts after the trial unless you cancel before it ends.
 
 ## Install
 
